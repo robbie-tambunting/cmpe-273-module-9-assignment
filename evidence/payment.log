@@ -1,0 +1,21 @@
+{"ts": "2026-12-01T04:08:21.537+00:00", "level": "WARNING", "service": "payment", "event": "delay_changed", "previous_delay_s": 0.0, "delay_s": 0.0}
+{"ts": "2026-12-01T04:08:34.740+00:00", "level": "INFO", "service": "payment", "request_id": "demo-success-200821", "method": "POST", "path": "/pay", "status": 200, "latency_ms": 0.14, "outcome": "success"}
+{"ts": "2026-12-01T04:10:18.874+00:00", "level": "WARNING", "service": "payment", "event": "delay_changed", "previous_delay_s": 0.0, "delay_s": 5.0}
+{"ts": "2026-12-01T04:11:06.574+00:00", "level": "INFO", "service": "payment", "request_id": "demo-fail-200821", "method": "POST", "path": "/pay", "status": 200, "latency_ms": 5001.39, "outcome": "success", "injected_delay_s": 5.0}
+{"ts": "2026-12-01T04:11:08.643+00:00", "level": "INFO", "service": "payment", "request_id": "demo-fail-200821-2", "method": "POST", "path": "/pay", "status": 200, "latency_ms": 5005.32, "outcome": "success", "injected_delay_s": 5.0}
+{"ts": "2026-12-01T04:11:10.674+00:00", "level": "INFO", "service": "payment", "request_id": "demo-fail-200821-3", "method": "POST", "path": "/pay", "status": 200, "latency_ms": 5005.3, "outcome": "success", "injected_delay_s": 5.0}
+{"ts": "2026-12-01T04:11:12.687+00:00", "level": "INFO", "service": "payment", "request_id": "demo-fail-200821-4", "method": "POST", "path": "/pay", "status": 200, "latency_ms": 5005.22, "outcome": "success", "injected_delay_s": 5.0}
+{"ts": "2026-12-01T04:11:14.705+00:00", "level": "INFO", "service": "payment", "request_id": "demo-fail-200821-5", "method": "POST", "path": "/pay", "status": 200, "latency_ms": 5007.75, "outcome": "success", "injected_delay_s": 5.0}
+{"ts": "2026-12-01T04:13:01.176+00:00", "level": "WARNING", "service": "payment", "event": "delay_changed", "previous_delay_s": 5.0, "delay_s": 0.0}
+{"ts": "2026-12-01T04:13:15.422+00:00", "level": "INFO", "service": "payment", "request_id": "demo-recover-200821-1", "method": "POST", "path": "/pay", "status": 200, "latency_ms": 0.13, "outcome": "success"}
+{"ts": "2026-12-01T04:13:15.436+00:00", "level": "INFO", "service": "payment", "request_id": "demo-recover-200821-2", "method": "POST", "path": "/pay", "status": 200, "latency_ms": 0.1, "outcome": "success"}
+{"ts": "2026-12-01T04:13:15.448+00:00", "level": "INFO", "service": "payment", "request_id": "demo-recover-200821-3", "method": "POST", "path": "/pay", "status": 200, "latency_ms": 0.1, "outcome": "success"}
+{"ts": "2026-12-01T04:13:15.461+00:00", "level": "INFO", "service": "payment", "request_id": "demo-recover-200821-4", "method": "POST", "path": "/pay", "status": 200, "latency_ms": 0.08, "outcome": "success"}
+{"ts": "2026-12-01T04:13:15.473+00:00", "level": "INFO", "service": "payment", "request_id": "demo-recover-200821-5", "method": "POST", "path": "/pay", "status": 200, "latency_ms": 0.08, "outcome": "success"}
+{"ts": "2026-12-01T04:13:15.486+00:00", "level": "INFO", "service": "payment", "request_id": "demo-recover-200821-6", "method": "POST", "path": "/pay", "status": 200, "latency_ms": 0.08, "outcome": "success"}
+{"ts": "2026-12-01T04:13:15.505+00:00", "level": "INFO", "service": "payment", "request_id": "demo-recover-200821-7", "method": "POST", "path": "/pay", "status": 200, "latency_ms": 0.08, "outcome": "success"}
+{"ts": "2026-12-01T04:13:15.517+00:00", "level": "INFO", "service": "payment", "request_id": "demo-recover-200821-8", "method": "POST", "path": "/pay", "status": 200, "latency_ms": 0.08, "outcome": "success"}
+{"ts": "2026-12-01T04:13:15.529+00:00", "level": "INFO", "service": "payment", "request_id": "demo-recover-200821-9", "method": "POST", "path": "/pay", "status": 200, "latency_ms": 0.08, "outcome": "success"}
+{"ts": "2026-12-01T04:13:15.540+00:00", "level": "INFO", "service": "payment", "request_id": "demo-recover-200821-10", "method": "POST", "path": "/pay", "status": 200, "latency_ms": 0.07, "outcome": "success"}
+{"ts": "2026-12-01T04:13:15.550+00:00", "level": "INFO", "service": "payment", "request_id": "demo-recover-200821-11", "method": "POST", "path": "/pay", "status": 200, "latency_ms": 0.09, "outcome": "success"}
+{"ts": "2026-12-01T04:13:15.560+00:00", "level": "INFO", "service": "payment", "request_id": "demo-recover-200821-12", "method": "POST", "path": "/pay", "status": 200, "latency_ms": 0.06, "outcome": "success"}
