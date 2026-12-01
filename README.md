@@ -211,7 +211,9 @@ How to read the recovery numbers:
 
 ## Reflection
 
-*(To be written.)*
+How do logs, traces, and metrics help diagnose failures in a distributed system?
+
+Each of the three measurements tell you something different about a distributed system and allow you to keep track of failures. Logs tell you what happened by providing specific error messages. Metrics tell you that something is wrong by providing measurement values such as error rate or response latency. Traces tell you where the failure happened via a request ID. In our assignment, metrics showed the the Checkout service's error rate rose to 0.833 and latency hit 2000ms. The logs recorded the timeout error in the checkout service for each failed request. Following the request ID across both the payment and checkout services' logs show where it happened.
 
 ## Project layout
 
