@@ -123,10 +123,15 @@ class Metrics:
         }
 
 
-def init_observability(app: Flask, service: str) -> logging.Logger:
-    """Attach request-ID, logging, metrics and probe routes to ``app``."""
+def init_observability(app: Flask, service: str, untracked=()) -> logging.Logger:
+    """Attach request-ID, logging, metrics and probe routes to ``app``.
+
+    ``untracked`` lists extra paths (e.g. admin endpoints) that should not be
+    logged or counted in metrics; handlers may log those events themselves.
+    """
     logger = _build_logger(service)
     metrics = Metrics()
+    skip_paths = UNTRACKED_PATHS | set(untracked)
 
     @app.before_request
     def _start_request():
@@ -138,7 +143,7 @@ def init_observability(app: Flask, service: str) -> logging.Logger:
     @app.after_request
     def _finish_request(response):
         response.headers[REQUEST_ID_HEADER] = g.request_id
-        if request.path in UNTRACKED_PATHS:
+        if request.path in skip_paths:
             return response
 
         latency_ms = round((time.perf_counter() - g.start_time) * 1000, 2)
